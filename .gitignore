@@ -1,0 +1,57 @@
+# Secrets — never commit
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+.venv-test/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.env
+*.local
+
+# Runtime / data
+logs/
+*.log
+*.pid
+uploads/
+volumes/
+*.db
+*.sqlite
+*.tmp
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.codebuddy/
+
+# Incomplete leftover (not part of portfolio demo)
+super_biz_agent_py-release-2026-03-21/
+
+# Large lock/cache noise (optional)
+.uv/
+
+# Local secret dumps (never commit)
+*env配置*.txt
+*env*.txt
+!frontend/.env.example
+!super_biz_agent_py-release-2026-05-17/.env.example
+李宇轩项目env配置.txt

@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/chat.ts","./src/api/sessions.ts","./src/api/trace.ts","./src/components/agenttracedrawer.tsx","./src/components/icons.tsx","./src/pages/quickchat.tsx"],"version":"5.9.3"}
